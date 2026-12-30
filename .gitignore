@@ -1,10 +1,5 @@
 # Godot 4
 .godot/
-.import/
-*.translation
-export.cfg
-export_presets.cfg
-export_credentials.cfg
 
 # Builds
 build/
@@ -12,14 +7,7 @@ build/
 *.pck
 *.zip
 
-# SQLite runtime data
-*.db-journal
-*.sqlite-journal
-saves/
-
-# Mono / OS / editors
-.mono/
-data_*/
+# OS / editors
 .DS_Store
 Thumbs.db
 .vscode/
